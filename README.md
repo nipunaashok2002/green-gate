@@ -3,10 +3,8 @@
 ### Test-Gated Transformer Cascades for Sustainable & Fast Code Generation
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-8db372.svg?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-4d6041.svg?style=flat-square)](LICENSE)
 [![Streamlit App](https://img.shields.io/badge/GreenGate-Copilot%20Live-a855f7.svg?style=flat-square&logo=streamlit&logoColor=white)](app/streamlit_app.py)
 [![Test Suite](https://img.shields.io/badge/Tests-8%20Passed%20%E2%9C%93-8db372.svg?style=flat-square)](tests/)
-[![IEEE 2026](https://img.shields.io/badge/IEEE-Ashok%20et%20al.%202026-c084fc.svg?style=flat-square)](https://ieee.org)
 [![Compute Saved](https://img.shields.io/badge/Compute%20Saved--15.54%25%20(p%20%3C%2010%E2%81%BB%E2%81%B7)-a855f7.svg?style=flat-square)](#-key-results-at-a-glance)
 
 > **Generative AI – Continuous Assessment Component (CAC) Project**  
