@@ -1,0 +1,19 @@
+{
+  "backend": "mock",
+  "dataset": "demo",
+  "cheap": "mock-qwen2.5-coder-1.5b",
+  "expensive": "mock-mistral-7b-instruct",
+  "budgets": {
+    "first_attempt": 128,
+    "summary": 32,
+    "escalation": 384,
+    "baseline": 384
+  },
+  "weights": {
+    "cheap": 1.5,
+    "expensive": 7.0
+  },
+  "adaptive_summary": false,
+  "n_tasks": 5,
+  "started": "2026-11-13 05:59:45"
+}

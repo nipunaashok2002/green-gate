@@ -1,0 +1,23 @@
+{
+  "vocab": 256,
+  "n_bottleneck": 16,
+  "local_window": 16,
+  "ctx_len": 256,
+  "tgt_len": 128,
+  "d_model": 192,
+  "n_layers": 4,
+  "n_heads": 4,
+  "mlp_mult": 4,
+  "batch": 16,
+  "lr": 0.001,
+  "warmup": 200,
+  "weight_decay": 0.1,
+  "seed": 0,
+  "model": "bottleneck",
+  "steps": 1500,
+  "n_params": 1828992,
+  "corpus": "/usr/local/lib/python3.13",
+  "train_minutes": 27.0,
+  "jax": "0.12.1",
+  "device": "cpu:0"
+}

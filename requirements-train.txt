@@ -1,0 +1,4 @@
+# Phase 3 training experiment (Bottleneck-Token Transformer) – runs on CPU, Apple Silicon or GPU
+-r requirements.txt
+jax>=0.4.30
+optax>=0.2.2

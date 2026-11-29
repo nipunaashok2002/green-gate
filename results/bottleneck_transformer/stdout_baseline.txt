@@ -1,0 +1,8 @@
+corpus: /usr/local/lib/python3.13 | train 8.6 MB, val 0.45 MB, test 1.21 MB
+model=baseline params=1.83M steps=1500
+step   250 | train 2.6625 | val 1.9445 | 5.2 min
+step   500 | train 1.6275 | val 1.5670 | 9.4 min
+step   750 | train 1.3486 | val 1.4158 | 13.4 min
+step  1000 | train 1.2129 | val 1.3140 | 17.7 min
+step  1250 | train 1.1223 | val 1.2475 | 22.0 min
+step  1500 | train 1.0526 | val 1.2192 | 25.9 min

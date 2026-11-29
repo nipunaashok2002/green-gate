@@ -1,0 +1,8 @@
+# Paper setup: Hugging Face + 4-bit NF4 on a CUDA GPU (e.g. Colab T4)
+-r requirements.txt
+torch>=2.2
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.43
+datasets>=2.20
+huggingface_hub>=0.24

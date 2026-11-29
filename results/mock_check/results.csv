@@ -1,0 +1,16 @@
+task_id,policy,passed,escalated,first_error_type,cheap_in,cheap_out,exp_in,exp_out,escalation_input_tokens,refinement_output_tokens,btokens_total,btokens_output,latency_s
+demo/moving_average,Baseline,True,False,,0,0,124,60,0,0,1288.0,420.0,7.944908041381489
+demo/moving_average,Standard Cascade,True,True,AssertionError,124,38,243,161,243,161,3071.0,1184.0,21.762597257950393
+demo/moving_average,Smart Cascade,True,True,AssertionError,245,57,150,60,150,79,1923.0,505.5,9.639814761898716
+demo/is_palindrome,Baseline,True,False,,0,0,102,41,0,0,1001.0,287.0,5.5326323369741175
+demo/is_palindrome,Standard Cascade,True,True,NameError,102,30,248,142,248,142,2928.0,1039.0,19.310117848780994
+demo/is_palindrome,Smart Cascade,True,True,NameError,204,48,127,40,127,58,1547.0,352.0,6.855969099466747
+demo/word_frequency,Baseline,True,False,,0,0,124,72,0,0,1372.0,504.0,9.38507264102768
+demo/word_frequency,Standard Cascade,True,True,SyntaxError,124,49,230,174,230,174,3087.5,1291.5,23.48921110286404
+demo/word_frequency,Smart Cascade,True,True,SyntaxError,247,69,152,72,152,92,2042.0,607.5,11.360869622097514
+demo/second_largest,Baseline,True,False,,0,0,106,52,0,0,1106.0,364.0,6.876785963310563
+demo/second_largest,Standard Cascade,True,True,AssertionError,106,27,217,153,217,153,2789.5,1111.5,20.382025248780145
+demo/second_largest,Smart Cascade,True,True,AssertionError,220,47,134,51,134,71,1695.5,427.5,8.213680338854326
+demo/running_max,Baseline,True,False,,0,0,96,48,0,0,1008.0,336.0,6.336724238443241
+demo/running_max,Standard Cascade,True,False,,96,41,0,0,0,0,205.5,61.5,1.0177777777777777
+demo/running_max,Smart Cascade,True,False,,96,41,0,0,0,0,205.5,61.5,1.0177777777777777

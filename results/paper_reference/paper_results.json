@@ -1,0 +1,71 @@
+{
+  "_source": "Experimental results: HumanEval (164 tasks), Qwen2.5-Coder-1.5B-Instruct -> Mistral-7B-Instruct-v0.2, 4-bit NF4, Tesla T4. Also published in N. Ashok, J. George, M. Singh, IEEE 2026.",
+  "n_tasks": 164,
+  "accuracy": {
+    "Baseline": {
+      "pass_at_1": 21.34,
+      "ci95": [
+        15.0,
+        27.7
+      ]
+    },
+    "Standard Cascade": {
+      "pass_at_1": 59.15,
+      "ci95": [
+        51.5,
+        66.7
+      ]
+    },
+    "Smart Cascade": {
+      "pass_at_1": 59.76,
+      "ci95": [
+        52.2,
+        67.3
+      ]
+    }
+  },
+  "escalation": {
+    "solved_by_cheap_model": 73,
+    "escalated": 91,
+    "recovered_standard": 24,
+    "recovered_smart": 25,
+    "solved_only_by_cascades": 65,
+    "unsolved_by_all": 58
+  },
+  "first_error_types_escalated": {
+    "SyntaxError": 40,
+    "NameError": 21,
+    "Other": 30
+  },
+  "refinement_output_tokens": {
+    "Standard Cascade": {
+      "mean": 242.9,
+      "sd": 68.9
+    },
+    "Smart Cascade": {
+      "mean": 199.9,
+      "sd": 69.0
+    },
+    "reduction_pct": 17.72
+  },
+  "compute_economy_btokens": {
+    "Standard Cascade": 1028.0,
+    "Smart Cascade": 868.3,
+    "reduction_pct": 15.54,
+    "paired_t_p": 3.88e-08
+  },
+  "cost_per_correct_task": {
+    "Baseline": 2722,
+    "Standard Cascade": 1738,
+    "Smart Cascade": 1453
+  },
+  "token_budgets": {
+    "first_attempt": 128,
+    "summary": 32,
+    "escalation": 384
+  },
+  "weights": {
+    "cheap": 1.5,
+    "expensive": 7.0
+  }
+}

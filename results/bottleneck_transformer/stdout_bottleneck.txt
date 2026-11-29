@@ -1,0 +1,8 @@
+corpus: /usr/local/lib/python3.13 | train 8.6 MB, val 0.45 MB, test 1.21 MB
+model=bottleneck params=1.83M steps=1500
+step   250 | train 2.6448 | val 1.9137 | 4.2 min
+step   500 | train 1.6211 | val 1.5793 | 8.9 min
+step   750 | train 1.3556 | val 1.4288 | 13.2 min
+step  1000 | train 1.2264 | val 1.3283 | 17.8 min
+step  1250 | train 1.1357 | val 1.2689 | 22.6 min
+step  1500 | train 1.0685 | val 1.2378 | 27.0 min

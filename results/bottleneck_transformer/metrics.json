@@ -1,0 +1,131 @@
+{
+  "task": "byte-level next-token prediction on held-out Python standard-library files",
+  "n_test_windows": 1024,
+  "context_len": 256,
+  "target_len": 128,
+  "n_bottleneck_tokens": 16,
+  "local_window": 16,
+  "params_baseline": 1825920,
+  "params_bottleneck": 1828992,
+  "train_steps": 1500,
+  "train_minutes": {
+    "baseline": 25.9,
+    "bottleneck": 27.0
+  },
+  "rows": [
+    {
+      "setting": "Baseline, full context (256 bytes)",
+      "model": "baseline",
+      "context_slots": 256,
+      "bpb": 1.9112427234649658,
+      "bpb_ci95": [
+        1.8746404647827148,
+        1.9478449821472168
+      ],
+      "perplexity": 3.761329174041748,
+      "kv_entries_per_layer": 384,
+      "kv_cache_mb_fp32": 2.359296,
+      "attention_mflops": 126.025728
+    },
+    {
+      "setting": "Baseline, truncated to last 32 bytes",
+      "model": "baseline",
+      "context_slots": 32,
+      "bpb": 1.934976577758789,
+      "bpb_ci95": [
+        1.8981670141220093,
+        1.9717861413955688
+      ],
+      "perplexity": 3.8237195014953613,
+      "kv_entries_per_layer": 160,
+      "kv_cache_mb_fp32": 0.98304,
+      "attention_mflops": 37.945344
+    },
+    {
+      "setting": "Bottleneck (16 learned tokens + last 16 bytes)",
+      "model": "bottleneck",
+      "context_slots": 32,
+      "bpb": 1.9485679864883423,
+      "bpb_ci95": [
+        1.9111285209655762,
+        1.9860074520111084
+      ],
+      "perplexity": 3.8599116802215576,
+      "kv_entries_per_layer": 160,
+      "kv_cache_mb_fp32": 0.98304,
+      "attention_mflops": 37.945344
+    }
+  ],
+  "truncation_curve": [
+    {
+      "context_slots": 0,
+      "bpb": 2.020550012588501
+    },
+    {
+      "context_slots": 16,
+      "bpb": 1.951676845550537
+    },
+    {
+      "context_slots": 32,
+      "bpb": 1.934976577758789
+    },
+    {
+      "context_slots": 64,
+      "bpb": 1.9191429615020752
+    },
+    {
+      "context_slots": 128,
+      "bpb": 1.9126343727111816
+    },
+    {
+      "context_slots": 256,
+      "bpb": 1.9112427234649658
+    }
+  ],
+  "bottleneck_vs_truncated": {
+    "bpb_reduction_%": -0.7024068862526306,
+    "paired_t": 5.058510780334473,
+    "p_ttest": 5.006223204873095e-07,
+    "p_wilcoxon": 6.4272039708157536e-06,
+    "windows_better_%": 44.140625
+  },
+  "bottleneck_vs_full": {
+    "bpb_gap": 0.037325263023376465,
+    "p_ttest": 1.5854080630601332e-38,
+    "gap_closed_vs_truncation_%": -57.26591459310677
+  },
+  "efficiency_vs_full": {
+    "kv_reduction_%": 58.33333333333333,
+    "attention_flops_reduction_%": 69.89079563182527,
+    "decode_ms_per_token_full": 4.7820481640599155,
+    "decode_ms_per_token_bottleneck": 2.334761148439668,
+    "decode_latency_reduction_%": 51.17654468671271,
+    "latency_note": "batch 8, CPU, median of 7 runs, same weights with different KV-cache size"
+  },
+  "long_context_projection": [
+    {
+      "context_len": 256,
+      "kv_entries_full": 384,
+      "kv_entries_bottleneck": 160,
+      "kv_reduction_%": 58.33333333333333
+    },
+    {
+      "context_len": 1024,
+      "kv_entries_full": 1152,
+      "kv_entries_bottleneck": 160,
+      "kv_reduction_%": 86.11111111111111
+    },
+    {
+      "context_len": 4096,
+      "kv_entries_full": 4224,
+      "kv_entries_bottleneck": 160,
+      "kv_reduction_%": 96.21212121212122
+    },
+    {
+      "context_len": 16384,
+      "kv_entries_full": 16512,
+      "kv_entries_bottleneck": 160,
+      "kv_reduction_%": 99.03100775193798
+    }
+  ]
+}

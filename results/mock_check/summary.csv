@@ -1,0 +1,4 @@
+Policy,Tasks,Pass@1 (%),95% CI,Escalation rate (%),Recovered after escalation,Mean escalation input tokens,Mean refinement output tokens,Mean cost (btokens_total),Cost per correct task,Mean latency (s)
+Baseline,5,100.0,"[100.0%, 100.0%]",0.0,0,0.0,0.0,1155.0,1155.0,7.215224644227417
+Standard Cascade,5,100.0,"[100.0%, 100.0%]",80.0,4,234.5,157.5,2416.3,2416.3,17.192345847230673
+Smart Cascade,5,100.0,"[100.0%, 100.0%]",80.0,4,140.75,75.0,1482.6,1482.6,7.417622320019016

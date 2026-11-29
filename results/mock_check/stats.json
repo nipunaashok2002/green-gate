@@ -1,0 +1,76 @@
+{
+  "cost_total": {
+    "metric": "btokens_total",
+    "A": "Standard Cascade",
+    "B": "Smart Cascade",
+    "mean_A": 2416.3,
+    "mean_B": 1482.6,
+    "reduction_%": 38.64172495137194,
+    "t": 3.883692103937478,
+    "p_ttest": 0.01778547067175413,
+    "p_wilcoxon": 0.125,
+    "n": 5
+  },
+  "cost_output": {
+    "metric": "btokens_output",
+    "A": "Standard Cascade",
+    "B": "Smart Cascade",
+    "mean_A": 937.5,
+    "mean_B": 390.8,
+    "reduction_%": 58.314666666666675,
+    "t": 3.999798262651545,
+    "p_ttest": 0.016132796763672314,
+    "p_wilcoxon": 0.125,
+    "n": 5
+  },
+  "latency": {
+    "metric": "latency_s",
+    "A": "Standard Cascade",
+    "B": "Smart Cascade",
+    "mean_A": 17.192345847230673,
+    "mean_B": 7.417622320019016,
+    "reduction_%": 56.8550889684793,
+    "t": 3.998739016245483,
+    "p_ttest": 0.016147018444193435,
+    "p_wilcoxon": 0.125,
+    "n": 5
+  },
+  "escalation_input_tokens": {
+    "metric": "escalation_input_tokens",
+    "A": "Standard Cascade",
+    "B": "Smart Cascade",
+    "mean_A": 234.5,
+    "mean_B": 140.75,
+    "reduction_%": 39.97867803837953,
+    "t": 9.76196247956582,
+    "p_ttest": 0.002283976366617977,
+    "p_wilcoxon": 0.125,
+    "n": 4
+  },
+  "refinement_output_tokens": {
+    "metric": "refinement_output_tokens",
+    "A": "Standard Cascade",
+    "B": "Smart Cascade",
+    "mean_A": 157.5,
+    "mean_B": 75.0,
+    "reduction_%": 52.38095238095238,
+    "t": 165.0,
+    "p_ttest": 4.908643468590688e-07,
+    "p_wilcoxon": 0.125,
+    "n": 4
+  },
+  "accuracy_mcnemar": {
+    "A": "Standard Cascade",
+    "B": "Smart Cascade",
+    "only_B_solved": 0,
+    "only_A_solved": 0,
+    "p_exact": 1.0
+  },
+  "accuracy_vs_baseline_mcnemar": {
+    "A": "Baseline",
+    "B": "Smart Cascade",
+    "only_B_solved": 0,
+    "only_A_solved": 0,
+    "p_exact": 1.0
+  }
+}

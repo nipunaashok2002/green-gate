@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+results/*/traces.jsonl
+!results/mock_check/traces.jsonl
+
+# Exclude AI agent instruction files
+CLAUDE.md
+*.log
