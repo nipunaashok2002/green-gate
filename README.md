@@ -66,6 +66,8 @@ Tested on **164 coding problems (OpenAI HumanEval benchmark)** on an **NVIDIA Te
 
 ## 🔬 Four Project Phases & What Was Built
 
+> **Phase index:** each phase has a one-page guide listing its report, code, results and run commands – [Phase 1](phases/phase1_comparative_study/README.md) · [Phase 2](phases/phase2_bottleneck/README.md) · [Phase 3](phases/phase3_benchmark/README.md) · [Phase 4](phases/phase4_demo/README.md)
+
 Every milestone of the CAC syllabus was fulfilled, with **extra metrics and additions** included in each phase:
 
 ```
@@ -212,6 +214,7 @@ greengate/
 │   └── analyze_results.py
 ├── notebooks/colab_benchmark.ipynb     # Phase 3: Colab T4 reproduction notebook
 ├── results/                            # Phase 3: results, trained weights, logs, figures
+├── phases/                             # One-page index per phase (report, code, results, commands)
 ├── docs/                               # Detailed Phase 1–4 milestone reports
 │   └── img/                            # Phase 4 app screenshots
 ├── tests/                              # Unit tests (pytest)
