@@ -126,6 +126,31 @@ Every milestone of the CAC syllabus was fulfilled, with **extra metrics and addi
   * **KV-Cache Memory:** Bounded to 0.98 MB (**−58.3% savings**, scaling to **−99.0%** at 16k context).
   * **Decode Latency:** **−51.18% faster** ($4.78 \to 2.33\text{ ms/token}$).
   * **Statistical Parity:** Exact McNemar test ($p = 0.84$) confirms zero accuracy loss.
+* **Code, Notebooks & Scripts:**
+
+| File | Purpose |
+|:---|:---|
+| [`notebooks/colab_benchmark.ipynb`](notebooks/colab_benchmark.ipynb) | One-click Colab (Tesla T4) reproduction of the HumanEval benchmark |
+| [`scripts/run_benchmark.py`](scripts/run_benchmark.py) | Runs Baseline, Standard and Smart Cascade on HumanEval (`hf` / `ollama` / `mock` backends), resumable |
+| [`scripts/analyze_results.py`](scripts/analyze_results.py) | Tables, statistical tests (paired t, Wilcoxon, McNemar) and figures for a run |
+| [`training/bottleneck_transformer.py`](training/bottleneck_transformer.py) | JAX model, bottleneck attention mask and training loop (baseline vs bottleneck) |
+| [`training/evaluate_bottleneck.py`](training/evaluate_bottleneck.py) | Bits/byte, KV-cache memory, attention FLOPs and decode latency |
+| [`src/smart_cascade/`](src/smart_cascade/) | Policies, sandbox judge, backends, prompts, metrics |
+| [`results/`](results/) | HumanEval results, trained weights, logs, metrics and figures |
+| [`tests/`](tests/) | Unit tests (judge, sanitisation, budgets, policies, attention mask) |
+
+```bash
+# HumanEval benchmark (GPU, or open the Colab notebook)
+pip install -r requirements-gpu.txt
+python scripts/run_benchmark.py --backend hf --out results/humaneval_hf
+python scripts/analyze_results.py --run results/humaneval_hf
+
+# Trained experiment (CPU, ~1 h)
+pip install -r requirements-train.txt
+python training/bottleneck_transformer.py --model baseline   --steps 1500
+python training/bottleneck_transformer.py --model bottleneck --steps 1500
+python training/evaluate_bottleneck.py
+```
 
 *Report:* [`docs/phase3_benchmark_report.md`](docs/phase3_benchmark_report.md)
 
@@ -140,6 +165,12 @@ Every milestone of the CAC syllabus was fulfilled, with **extra metrics and addi
   * **6 Industry Coding Workloads:** Stream processing, web token security, lexical indexing, algorithmic filtering, IoT peak sensor tracking, and a custom code/test editor.
   * **Prompt Diff Inspector:** Side-by-side prompt diff contrasting the bloated standard prompt ($280+$ tokens) against GreenGate's surgical diagnostic prompt ($110$ tokens).
   * **Team Carbon ROI Calculator:** Real-time calculator modeling annual kWh saved, metric tons of $\text{CO}_2$ abated, and cloud compute cost savings ($).
+
+| Solve & verify | Team impact |
+|:---:|:---:|
+| ![Solve and verify](docs/img/demo_solve.png) | ![Team impact](docs/img/demo_impact.png) |
+
+More screenshots: [`docs/phase4_demo_guide.md`](docs/phase4_demo_guide.md#5-screenshots).
 
 *Report:* [`docs/phase4_demo_guide.md`](docs/phase4_demo_guide.md)
 
@@ -173,11 +204,16 @@ greengate/
 │   ├── policies.py                     # Baseline, StandardCascade, SmartCascade
 │   ├── sandbox.py                      # Subprocess test execution sandbox
 │   └── demo_tasks.py                   # Real-world engineering tasks
-├── training/                           # JAX from-scratch model training
+├── training/                           # Phase 3: JAX from-scratch model training
 │   ├── bottleneck_transformer.py       # Baseline vs Bottleneck Transformer
 │   └── evaluate_bottleneck.py          # Bits/byte, KV memory, and latency evaluators
-├── results/paper_reference/            # Benchmark results on 164 HumanEval tasks
+├── scripts/                            # Phase 3: HumanEval benchmark runner & analysis
+│   ├── run_benchmark.py
+│   └── analyze_results.py
+├── notebooks/colab_benchmark.ipynb     # Phase 3: Colab T4 reproduction notebook
+├── results/                            # Phase 3: results, trained weights, logs, figures
 ├── docs/                               # Detailed Phase 1–4 milestone reports
+│   └── img/                            # Phase 4 app screenshots
 ├── tests/                              # Unit tests (pytest)
 └── README.md                           # Master documentation
 ```

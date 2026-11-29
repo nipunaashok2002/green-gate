@@ -90,3 +90,39 @@ pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
 Open your browser at `http://localhost:8501`.
+
+---
+
+## 5. Screenshots
+
+**Landing view** – hero banner, 4-step explainer, task selector and sidebar control plane.
+
+![Landing view](img/demo_dashboard.png)
+
+**How it works** – the four steps of the Smart Cascade.
+
+![How it works](img/demo_how.png)
+
+**Sidebar control plane** – Tier-1, bottleneck and router settings.
+
+![Sidebar](img/demo_sidebar.png)
+
+**Solve & verify** – verified code, per-task savings and the cascade trace.
+
+![Solve and verify](img/demo_solve.png)
+
+**Behind the scenes** – first attempt, diagnostic hint, 7B fix.
+
+![Trace](img/demo_trace.png)
+
+**Prompt diff** – what the 7B model receives in the Standard Cascade vs GreenGate.
+
+![Prompt diff](img/demo_prompt_diff.png)
+
+**Team impact** – headline results and the annual carbon calculator.
+
+![Team impact](img/demo_impact.png)
+
+**Benchmark comparison** – Pass@1 and compute per solved problem on 164 HumanEval tasks.
+
+![Benchmark](img/demo_benchmark.png)
