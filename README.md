@@ -8,7 +8,20 @@
 [![Compute Saved](https://img.shields.io/badge/Compute%20Saved--15.54%25%20(p%20%3C%2010%E2%81%BB%E2%81%B7)-a855f7.svg?style=flat-square)](#-key-results-at-a-glance)
 
 > **Generative AI – Continuous Assessment Component (CAC) Project**  
-> **Nipuna Ashok** 2548033. M.Sc. Data Science, CHRIST (Deemed to be University) 
+> **Nipuna Ashok** 2548033. M.Sc. Data Science, CHRIST (Deemed to be University)
+> 
+---
+
+<div align="center">
+
+# 🌐 **[TRY THE LIVE INTERACTIVE APP HERE ➔](https://green-gate.streamlit.app)** 🌐
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://green-gate.streamlit.app](https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/))
+
+### **👉 Zero installation required — runs live in your browser! 👈**  
+*Test code generation live, tune token limits, and view real-time carbon telemetry.*
+
+</div>
 
 ---
 
