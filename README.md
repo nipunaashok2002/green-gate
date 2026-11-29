@@ -9,21 +9,18 @@
 
 > **Generative AI – Continuous Assessment Component (CAC) Project**  
 > **Nipuna Ashok** 2548033. M.Sc. Data Science, CHRIST (Deemed to be University)
-> 
----
-
-<div align="center">
-
-# 🌐 **[TRY THE LIVE INTERACTIVE APP HERE ➔](https://green-gate.streamlit.app)** 🌐
-
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([(https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/)](https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/))
-
-### **👉 Zero installation required — runs live in your browser! 👈**  
-*Test code generation live, tune token limits, and view real-time carbon telemetry.*
-
-</div>
 
 ---
+
+# 🚀 [Click Here to Open the Live App ➔](https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/)
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/)
+
+> **Live Demo for Reviewers:** Test code generation, tune token limits, and view carbon savings live in your browser (no installation needed).
+
+---
+
+
 
 ## ⚡ The Big Idea in 30 Seconds
 
