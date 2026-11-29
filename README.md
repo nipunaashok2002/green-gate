@@ -10,9 +10,7 @@
 [![Compute Saved](https://img.shields.io/badge/Compute%20Saved--15.54%25%20(p%20%3C%2010%E2%81%BB%E2%81%B7)-a855f7.svg?style=flat-square)](#-key-results-at-a-glance)
 
 > **Generative AI – Continuous Assessment Component (CAC) Project**  
-> **Author:** Nipuna Ashok · M.Sc. Data Science, CHRIST (Deemed to be University)  
-> **Course Timeline:** 13 November 2026 – 29 November 2026  
-> **Published Paper:** *Ashok, N., George, J., & Singh, M.* (IEEE 2026). *An Efficient LLM Agent Framework for Cost Optimization through Token Optimization and Trajectory Reduction*.
+> **Nipuna Ashok** 2548033. M.Sc. Data Science, CHRIST (Deemed to be University) 
 
 ---
 
