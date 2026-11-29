@@ -16,7 +16,7 @@
 
 # 🌐 **[TRY THE LIVE INTERACTIVE APP HERE ➔](https://green-gate.streamlit.app)** 🌐
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://green-gate.streamlit.app](https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/))
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([(https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/)](https://green-gate-gwvwadcvvm6l3hsr7aihcu.streamlit.app/))
 
 ### **👉 Zero installation required — runs live in your browser! 👈**  
 *Test code generation live, tune token limits, and view real-time carbon telemetry.*
