@@ -72,7 +72,6 @@ Every milestone of the CAC syllabus was fulfilled, with **extra metrics and addi
 ### Phase 1: Comparative Study of Generative Architectures
 * **Milestone Goal:** Compare Transformer, GAN, VAE, and Diffusion across 4 metrics (*Stability, Quality, Speed, Latent Interpretability*).
 * **What We Implemented:** Evaluated all 4 architectures with formal mathematical foundations ($p_\theta(x_{<t})$, Minimax loss, ELBO, and DDPM noise matching).
-* **⭐ Extra Value Added:** Expanded from 4 metrics to **8 Comprehensive Evaluation Dimensions**:
 
 | Dimension | Transformer (AR) | GAN | VAE | Diffusion (DDPM) |
 |:---|:---:|:---:|:---:|:---:|
@@ -80,10 +79,10 @@ Every milestone of the CAC syllabus was fulfilled, with **extra metrics and addi
 | **2. Generation Quality** | **State of the Art (Code/Text)** | High (Images) | Moderate | State of the Art (Images) |
 | **3. Inference Speed** | Moderate ($O(N)$ sequential) | **Ultra-Fast** (1 pass) | **Ultra-Fast** (1 pass) | Very Slow (20–1000 steps) |
 | **4. Latent Space** | Distributed Attention Heads | Continuous Vector Math | Smooth Gaussian Prior | Trajectory Score Fields |
-| **5. Memory Scaling [EXTRA]** | Linear KV-cache growth | **Constant $O(1)$** | **Constant $O(1)$** | Moderate |
-| **6. Mode Coverage [EXTRA]** | **Complete (Likelihood)** | Mode Collapse Risk | Complete | Complete |
-| **7. Carbon Cost [EXTRA]** | High (Context-bound) | **Ultra-Low** | **Ultra-Low** | Very High |
-| **8. Code Syntax Fit [EXTRA]** | **Optimal (Discrete AST)** | Infeasible | Poor | Suboptimal |
+| **5. Memory Scaling** | Linear KV-cache growth | **Constant $O(1)$** | **Constant $O(1)$** | Moderate |
+| **6. Mode Coverage** | **Complete (Likelihood)** | Mode Collapse Risk | Complete | Complete |
+| **7. Carbon Cost** | High (Context-bound) | **Ultra-Low** | **Ultra-Low** | Very High |
+| **8. Code Syntax Fit** | **Optimal (Discrete AST)** | Infeasible | Poor | Suboptimal |
 
 *Report:* [`docs/phase1_comparative_study.md`](docs/phase1_comparative_study.md)
 
@@ -97,7 +96,6 @@ Every milestone of the CAC syllabus was fulfilled, with **extra metrics and addi
   1. **Shallow Edge Path:** Qwen-1.5B answers first at low energy.
   2. **Deterministic Gate:** Automated unit tests verify the code.
   3. **Information Bottleneck:** If tests fail, the 1.5B model compresses the error into $\le 32$ tokens ($x \oplus z$), cutting 7B prefill attention FLOPs by **84%**.
-* **⭐ Extra Value Added:**
   * **Adaptive Error Budgeting:** Auto-adjusts hint limits based on bug severity ($24$ tokens for typos, $32$ for type errors, $48$ for complex logic).
   * **In-Architecture Bottleneck Transformer:** Built a custom block-attention mask bounding KV-cache retention to 32 slots permanently.
 
@@ -110,7 +108,7 @@ Every milestone of the CAC syllabus was fulfilled, with **extra metrics and addi
 * **What We Implemented:**
   1. Evaluated dual foundation models (**Qwen2.5-Coder-1.5B + Mistral-7B**) on all **164 HumanEval problems** on an **NVIDIA Tesla T4 GPU**.
   2. Trained two 1.83M parameter Transformers **from scratch in JAX** on Python source code (Baseline vs Bottleneck-Token Transformer).
-* **⭐ Extra Value Added (9 Quantitative Metrics Logged):**
+* **(9 Quantitative Metrics Logged):**
   * **Task Accuracy:** Pass@1 increased from 21.34% (7B alone) to **59.76%**.
   * **Compute Economy:** $C_i$ reduced by **15.54%** ($p = 3.88 \times 10^{-8}$ paired t-test).
   * **Prompt Context:** Compressed by **60.6%** ($280.2 \to 110.4$ tokens).
@@ -177,18 +175,6 @@ greengate/
 ```
 
 ---
-
-## 📜 Citation
-
-```bibtex
-@inproceedings{ashok2026smartcascade,
-  title     = {An Efficient LLM Agent Framework for Cost Optimization through Token Optimization and Trajectory Reduction},
-  author    = {Ashok, Nipuna and George, Jossy and Singh, Monisha},
-  booktitle = {Proceedings of the IEEE International Conference on Generative AI and Intelligent Systems},
-  year      = {2026},
-  publisher = {IEEE}
-}
-```
 
 ---
 
