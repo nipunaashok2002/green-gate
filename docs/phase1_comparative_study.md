@@ -12,9 +12,7 @@ This report compares the four architectures named in the brief – **Transformer
 
 ### 1.1 Transformer (autoregressive)
 
-A decoder-only Transformer models a sequence by factorising its probability left to right:
-
-$$p_\theta(x_1,\dots,x_n)=\prod_{t=1}^{n}p_\theta(x_t\mid x_{<t})$$
+A decoder-only Transformer models a sequence by factorising its probability left to right
 
 Each layer applies **multi-head self-attention** followed by a position-wise MLP, both wrapped in residual connections and layer norm:
 
